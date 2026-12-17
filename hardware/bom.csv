@@ -1,0 +1,9 @@
+item,qty,purpose,est_cost_inr_low,est_cost_inr_high,notes
+Doppler speed radar module,1,Vehicle speed measurement,2000,5000,"Verify range, interface and mounting angle against the datasheet"
+Camera module (night-capable),1,Pedestrian and vehicle detection,1000,3000,Raspberry Pi compatible or USB camera
+Edge computer (Raspberry Pi 5),1,Runs detection and risk logic locally,5000,9000,Includes power supply and storage card; confirm RAM for the chosen model
+ESP32 development board,1,Warning controller and unit-to-unit messaging,350,700,Drives lamps and buzzer through a driver stage
+LED warning display (demonstration),1,Driver-facing warning,1000,3000,Use a MOSFET or relay driver; do not power from GPIO
+Wireless communication module,1,Unit-to-unit alerts,500,1500,Wi-Fi for demo; LoRa or cellular for range; check Indian radio rules
+Power system and weather-resistant enclosure,1,"Battery, regulation, protection, housing",2500,5000,Check ratings for dust and water ingress before outdoor use
+TOTAL per demonstration unit,,,12350,27200,"Planning estimates, not supplier quotes"

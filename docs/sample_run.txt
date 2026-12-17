@@ -1,0 +1,8 @@
+RoadLink 360 simulation (synthetic traffic, seed=7)
+  vehicles simulated                    : 200
+  vehicles with advisory or higher      : 130
+  vehicles with pedestrian warning      : 73
+  vehicles with critical warning        : 73
+  LED warning activations               : 226
+  logged events by type                 : {'PED_CRITICAL': 73, 'PED_WARNING': 71, 'SPEEDING': 121}
+  database                              : data/demo.db
